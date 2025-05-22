@@ -33,7 +33,6 @@ This frontend is built using React.js and serves as the user interface for the A
 
 * React.js (CRA)
 * CSS for styling
-* React Router (if applicable)
 
 ## Notes
 
