@@ -17,6 +17,7 @@ The frontend includes a comprehensive dashboard interface featuring:
 
 ### Authentication Integration
 * **AuthContext Integration** - Seamless user authentication state management
+* **Role based authentication** - Added role based user management
 * **Route Protection** - Automatic redirect to login if user not authenticated
 * **User Session Management** - Real-time user data display and logout confirmation
 * **Loading States** - Elegant loading spinner with AT-AT branding
