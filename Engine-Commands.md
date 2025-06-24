@@ -755,3 +755,14 @@ Response:
 Description:  
 - Used to test whether the daemon is reachable and responsive  
 ```
+
+                    .==.
+                   ()''()-.
+        .---.       ;--; /
+      .'_:___". _..'.  __'.
+      |__ --==|'-''' \'...;
+      [  ]  :[|       |---\
+      |__| I=[|     .'    '.
+      / / ____|     :       '._
+     |-/.____.'      | :       :
+snd /___\ /___\      '-'._----'
