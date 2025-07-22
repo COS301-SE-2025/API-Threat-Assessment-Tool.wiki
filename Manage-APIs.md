@@ -1,9 +1,9 @@
 # Manage APIs Page
 
 ## Overview
-The Manage APIs page is a core component of the API Threat Assessment Tool (AT-AT), a COS301 Capstone Project developed in 2025. This page allows users to manage their APIs by viewing, adding, editing, and deleting API entries. It also supports importing API specifications via file upload, ensuring users can efficiently manage their API inventory for threat assessment.
+The Manage APIs page is the core component of the API Threat Assessment Tool (AT-AT), a COS301 Capstone Project developed in 2025. This page is designed to help users manage their APIs by providing functionalities such as viewing, adding, editing, deleting, and importing API specifications. The page integrates with the application's theme context (light/dark mode) and authentication system, making it part of the authenticated user dashboard.
 
-The page is accessible at the route `/manage-apis` and is part of the authenticated user dashboard. It integrates with the application's theme context (light/dark mode) and authentication system.
+The page is accessible at the route /manage-apis, and it ensures seamless management of API endpoints with features that support threat assessment for various APIs.
 
 ## Features
 
