@@ -33,8 +33,8 @@ The modal includes "Cancel" and "Save" buttons to discard or save changes.
 ### 3. File Upload for API Specification
 Introduced on May 27, 2025: Users can upload a JSON file containing an API specification to automatically add an API.
 
-**Supported Format**: JSON file with at least `name` and `baseUrl` fields. Optional fields: `description`, `status`.
-
+**Supported Format**
+ JSON: The file must have a structure similar to the following:
 **Example File:**
 ```json
 {
@@ -43,3 +43,10 @@ Introduced on May 27, 2025: Users can upload a JSON file containing an API speci
   "description": "A test API for demonstration",
   "status": "Active"
 }
+YAML: The YAML format can be used for importing APIs with the same fields as JSON. Here's an example of a YAML file:
+```yaml
+  name: Test API
+  baseUrl: https://api.test.com
+  description: A test API for demonstration
+  status: Active
+```
