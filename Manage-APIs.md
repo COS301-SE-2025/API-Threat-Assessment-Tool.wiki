@@ -43,6 +43,7 @@ Introduced on May 27, 2025: Users can upload a JSON file containing an API speci
   "description": "A test API for demonstration",
   "status": "Active"
 }
+```
 ### YAML: The YAML format can be used for importing APIs with the same fields as JSON. Here's an example of a YAML file:
 ```yaml
   name: Test API
