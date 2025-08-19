@@ -6,6 +6,7 @@
 "data": {}
 }
 ```
+
 Response:  
 
 - status = 200  
@@ -13,7 +14,7 @@ Response:
 
 Description:  
 - Used to test whether the daemon is reachable and responsive  
-```
+
 
 ### Register New User
 ```json
