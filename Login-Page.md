@@ -3,7 +3,7 @@
 The frontend includes a complete login interface featuring:
 
 - Username/email and password input fields  
-- Login button and a "Continue with Google" OAuth button  
+- Login button and an optional "Continue with Google" OAuth button  
 - User-friendly error handling (if implemented)  
 - Responsive design matching the AT-AT theme  
 - Form validation and submission handling (client-side)
