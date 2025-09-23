@@ -27,7 +27,7 @@ This frontend is built using React.js and serves as the user interface for the A
    npm start
    ```
 5. **Open browser at:**
-   `http://localhost:3000`
+   `http://localhost:3002`
 
 ## Technologies Used
 
