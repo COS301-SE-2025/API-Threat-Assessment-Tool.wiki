@@ -16,7 +16,6 @@ git checkout documentation
 cd documentation
 ```
 
----
 
 **Sections**
 
@@ -217,13 +216,8 @@ pnpx wrangler pages deploy dist --project-name=AT-ATDocs
 
 ---
 
-## 5) Coming Soon — CI/CD
 
-CI/CD is not configured yet. Once finalized, this section will document the workflow for building and publishing `documentation/dist/` to Cloudflare Pages on merges to `main`.
-
----
-
-## 6) Style Guide — Writing Conventions
+## 5) Style Guide — Writing Conventions
 
 **Voice & tone**
 
@@ -251,7 +245,7 @@ CI/CD is not configured yet. Once finalized, this section will document the work
 
 ---
 
-## 7) Troubleshooting — Common Issues
+## 6) Troubleshooting — Common Issues
 
 **`pnpm: command not found`**
 Install pnpm globally: `npm i -g pnpm`.
@@ -270,7 +264,7 @@ Use relative links; ensure paths are valid. If a custom base is used, set `base`
 
 ---
 
-## 8) How to Deploy Your Change (Step-by-Step)
+## 7) How to Deploy Your Change (Step-by-Step)
 
 1. **Sync**: `git pull origin main`
 2. **Branch**: `git checkout -b docs/<slug>`
@@ -288,7 +282,7 @@ Use relative links; ensure paths are valid. If a custom base is used, set `base`
 
 ---
 
-## 9) Release & Versioning (Optional)
+## 8) Release & Versioning (Optional)
 
 If you need docs versioning (e.g., `v1`, `vNext`):
 
@@ -298,7 +292,7 @@ If you need docs versioning (e.g., `v1`, `vNext`):
 
 ---
 
-## 10) Governance — What Must Exist Before Merge
+## 9) Governance — What Must Exist Before Merge
 
 * Page has `title` & `description`.
 * Links checked locally.
@@ -308,7 +302,7 @@ If you need docs versioning (e.g., `v1`, `vNext`):
 
 ---
 
-## 11) Appendix — Useful Commands
+## 10) Appendix — Useful Commands
 
 ```bash
 # Install deps
