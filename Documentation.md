@@ -16,6 +16,8 @@ git checkout documentation
 cd documentation
 ```
 
+---
+
 **Sections**
 
 * Local dev: see **2) Getting Started**
