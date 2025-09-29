@@ -205,7 +205,7 @@ cd documentation
 pnpm build
 
 # Deploy dist/ to Cloudflare Pages
-pnpx wrangler pages deploy dist --project-name=AT-ATDocs
+pnpx wrangler pages deploy dist --project-name=at-atdocs
 ```
 
 **Notes**
